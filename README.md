@@ -1,166 +1,24 @@
-# 👋 Hi, I'm Chethan Gowda P
+# 💫 About Me:
+A Computer Science student who is currently building my skills in software and web development.instead of only studying concepts, I like creating actual projects and experimenting with different technologies.
 
-### 💻 Computer Science Student | Web Developer | Tech Enthusiast
 
-I'm a Computer Science student passionate about **web development, software development, and building practical projects**. I enjoy learning new technologies and turning ideas into simple, useful applications.
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ChethanGowda ) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:chethangowda140806@gmail.com) 
 
----
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=chethangowda-P112&theme=blueberry&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=chethangowda-P112&theme=blueberry&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=chethangowda-P112&theme=blueberry&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-## 🚀 About Me
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=chethangowda-P112&theme=shadow_red&no-frame=false&no-bg=false&margin-w=4)
 
-* 🎓 Computer Science Engineering Student
-* 💻 Interested in **Web Development & Software Development**
-* 🌱 Currently learning **React, Node.js, Python & Flask**
-* 🛠️ Building beginner-friendly projects to strengthen my development skills
-* 📚 Continuously learning new technologies and improving my programming skills
-* 🎯 Goal: Become a skilled **Full-Stack Developer**
-
----
-
-## 🛠️ Tech Stack
-
-### 🌐 Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react" />
-</p>
-
-### ⚙️ Backend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,python,flask" />
-</p>
-
-### 🗄️ Database
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite" />
-</p>
-
-### 🔧 Tools & Platforms
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,netlify,vercel" />
-</p>
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
 ---
+[![](https://komarev.com/ghpvc/?username=chethangowda-P112&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 📌 Featured Projects
-
-### 🎫 Online Ticket Booking System
-
-A beginner-friendly web application for online ticket booking.
-
-**Technologies:**
-`HTML` `CSS` `JavaScript`
-
----
-
-### 🧠 Quiz Application
-
-An interactive quiz application with questions, answer selection and score calculation.
-
-**Technologies:**
-`HTML` `CSS` `JavaScript`
-
----
-
-### 🎓 Student Attendance Management System
-
-A student attendance management application that allows users to add student details, mark students as present or absent, and calculate attendance percentages.
-
-**Technologies:**
-`HTML` `CSS` `JavaScript` `Python` `Flask` `SQLite`
-
----
-
-### 🍽️ Hotel Management System
-
-A web application for viewing a food menu and placing food orders.
-
-**Technologies:**
-`HTML` `CSS` `JavaScript` `Python` `Flask` `SQLite`
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=chethangowda-P112&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chethangowda-P112&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-</p>
-
----
-
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=chethangowda-P112&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chethangowda-P112&theme=tokyo-night&hide_border=true" />
-</p>
-
----
-
-## 🎯 Current Goals
-
-* 🔹 Improve my JavaScript skills
-* 🔹 Build more React projects
-* 🔹 Learn Node.js and backend development
-* 🔹 Develop full-stack applications
-* 🔹 Improve problem-solving and DSA skills
-* 🔹 Contribute to open-source projects
-* 🔹 Build a strong software development portfolio
-
----
-
-## 📚 Currently Learning
-
-```text
-HTML & CSS       ████████████████████ 100%
-JavaScript       ████████████████░░░░  80%
-Python           ███████████████░░░░░  75%
-React            ████████████░░░░░░░░  60%
-Node.js          ██████████░░░░░░░░░░  50%
-Flask            ██████████░░░░░░░░░░  50%
-SQL              █████████████░░░░░░░  65%
-```
-
----
-
-## 🌐 Connect With Me
-
-<p align="left">
-  <a href="mailto:chethangowda140806@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/chethan-gowda-p/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/chethangowda-P112">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
----
-
-## 💡 Developer Quote
-
-> "The best way to learn programming is to build something."
-
----
-
-## ⭐ Thanks for Visiting!
-
-Thanks for stopping by my GitHub profile!
-Feel free to explore my repositories and connect with me.
-
-<p align="center">
-  <b>🚀 Keep Learning • Keep Building • Keep Growing 🚀</b>
-</p>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
